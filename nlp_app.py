@@ -6,6 +6,8 @@ from nltk.stem.wordnet import WordNetLemmatizer
 from textblob import TextBlob
 import re
 
+nltk.download("wordnet")
+nltk.download("omw-1.4")
 
 st.title("NLP App")
 st.subheader("Input test for sentiment Analysis")
